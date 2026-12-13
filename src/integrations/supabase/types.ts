@@ -23,6 +23,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_id: string
           created_at?: string
@@ -59,6 +60,7 @@ export type Database = {
           user_agent: string | null
           webauthn_verified_at: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_id: string
           claimed_at?: string
@@ -96,6 +98,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -129,6 +132,7 @@ export type Database = {
           public_key: string
           transports: string[]
         }
+        ComputedFields: never
         Insert: {
           aaguid?: string | null
           admin_id: string
@@ -179,6 +183,7 @@ export type Database = {
           purpose: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_id?: string | null
           challenge: string
@@ -222,6 +227,7 @@ export type Database = {
           ip: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_id: string
           consumed_at?: string | null
@@ -260,6 +266,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -287,6 +294,7 @@ export type Database = {
           session_id: string
           used_history: boolean
         }
+        ComputedFields: never
         Insert: {
           action?: string
           content: string
@@ -327,6 +335,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           admin_id?: string | null
           created_at?: string
@@ -361,6 +370,7 @@ export type Database = {
           count: number
           day: string
         }
+        ComputedFields: never
         Insert: {
           admin_id: string
           count?: number
@@ -388,6 +398,7 @@ export type Database = {
           messages: number
           owner_key: string
         }
+        ComputedFields: never
         Insert: {
           day: string
           images?: number
@@ -410,6 +421,7 @@ export type Database = {
           owner_key: string
           user_hash: string
         }
+        ComputedFields: never
         Insert: {
           bound_at?: string
           label?: string | null
@@ -435,6 +447,7 @@ export type Database = {
           reference: string
           user_hash: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -460,6 +473,7 @@ export type Database = {
           updated_at: string
           user_hash: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           expires_at: string
@@ -485,6 +499,7 @@ export type Database = {
           updated_at: string
           user_hash: string
         }
+        ComputedFields: never
         Insert: {
           ciphertext: string
           client_updated_at: string
@@ -521,6 +536,7 @@ export type Database = {
           tier: string | null
           user_hash: string | null
         }
+        ComputedFields: never
         Insert: {
           amount?: number | null
           checkout_id: string
@@ -560,6 +576,7 @@ export type Database = {
           source_ticket_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer: string
           created_at?: string
@@ -590,6 +607,7 @@ export type Database = {
           updated_at: string
           window_start: string
         }
+        ComputedFields: never
         Insert: {
           bucket: string
           count?: number
@@ -614,6 +632,7 @@ export type Database = {
           sender: string
           ticket_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -651,6 +670,7 @@ export type Database = {
           updated_at: string
           user_hash: string | null
         }
+        ComputedFields: never
         Insert: {
           access_token: string
           contact_email?: string | null
