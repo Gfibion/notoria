@@ -1,5 +1,5 @@
 import { Database } from '@nozbe/watermelondb';
-import LokiJSAdapter from '@nozbe/watermelondb/adapters/lokijs';
+import LokiJSAdapterModule from '@nozbe/watermelondb/adapters/lokijs';
 import { notoriaSchema } from './schema';
 import { notoriaMigrations } from './migrations';
 import {
@@ -26,6 +26,8 @@ import {
  * first collection access.
  */
 
+// The CommonJS package may be wrapped in a default export by the dev bundler.
+const LokiJSAdapter = (LokiJSAdapterModule as any).default ?? LokiJSAdapterModule;
 const adapter = new LokiJSAdapter({
   schema: notoriaSchema,
   migrations: notoriaMigrations,

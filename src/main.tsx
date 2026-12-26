@@ -7,6 +7,7 @@ import { initInstallSensors } from "./lib/pwa";
 import { applyUiLayout } from "./lib/ui-layout";
 import { getSettings } from "./lib/db";
 import { initQuickNoteHost } from "./lib/quick-note-overlay";
+import { initAndroidOverlayHost } from "./lib/android-overlay";
 
 initQuickNoteHost();
 
@@ -46,6 +47,7 @@ async function boot() {
       <App />
     </HelmetProvider>
   );
+  initAndroidOverlayHost();
 
 }
 

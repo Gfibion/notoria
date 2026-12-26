@@ -5,6 +5,7 @@ import { getSettings, saveSettings, AppSettings } from '@/lib/db';
 import { useTheme } from 'next-themes';
 import { cn } from '@/lib/utils';
 import { applyUiLayout } from '@/lib/ui-layout';
+import { AndroidOverlaySettings } from './AndroidOverlaySettings';
 
 interface SettingsDialogProps {
   open: boolean;
@@ -106,6 +107,7 @@ export function SettingsDialog({ open, onClose }: SettingsDialogProps) {
         </div>
 
         <div className="p-4 space-y-6">
+          <AndroidOverlaySettings />
           {/* Theme Section */}
           <div>
             <h3 className="text-sm font-medium text-foreground mb-3">Theme</h3>

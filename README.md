@@ -74,6 +74,8 @@ When you choose cloud backup, everything is encrypted on your device with a key 
 
 ## 📱 Install it like an app
 
+For the Android APK project and native floating quick-note editor, see [Android setup and device checks](android/README.md). APK compilation and phone testing require a local Android development environment.
+
 Novaryn is a Progressive Web App. Install it on your phone, tablet, or desktop for a full app-like experience that works completely offline.
 
 - **Mobile**: Tap the share/menu button in your browser → "Add to Home Screen"
